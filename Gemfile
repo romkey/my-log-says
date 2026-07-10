@@ -6,7 +6,7 @@ ruby '3.3.11'
 
 gem 'bootsnap', require: false
 gem 'dotenv-rails', groups: %i[development test]
-gem 'excon', '~> 1.2'
+gem 'excon', '~> 1.5'
 gem 'pg', '~> 1.6'
 gem 'puma', '>= 6.0'
 gem 'rails', '8.1.3'
